@@ -1,0 +1,8 @@
+{
+  "name": "GajWatch",
+  "description": "A cinematic, AI-powered wildlife exploration dashboard inspired by National Geographic aesthetics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

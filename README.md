@@ -1,42 +1,20 @@
-# gajwatch
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
 
----
+# Run and deploy your AI Studio app
 
-## 🔗 Project Links
-- **Live Demo:** [https://elewatch-ai.vercel.app ](https://ai.studio/apps/drive/1iSMGp4bYZEa7F_Gc049eRsQCUamNcwNE) 
-- **GitHub Repo:** https://github.com/aryanpatil-07/gajwtch 
----
+This contains everything you need to run your app locally.
 
-## 📊 AI Model
-- Random Forest classifier
-- Inputs: time, location, rainfall, temperature, herd size
-- Output: conflict risk probability
+View your app in AI Studio: https://ai.studio/apps/drive/1iSMGp4bYZEa7F_Gc049eRsQCUamNcwNE
 
----
+## Run Locally
 
-## 🧪 Dataset
-Due to restrictions on real wildlife tracking data, a **realistic simulated dataset** was created based on:
-- Forest Department reports
-- MoEFCC statistics
-- Published wildlife movement studies
+**Prerequisites:**  Node.js
 
----
 
-## 🌱 Impact
-- Prevents human fatalities
-- Protects elephants
-- Reduces crop loss
-- Enables data-driven forest management
-
----
-
-## 📚 References
-- MoEFCC (India)
-- Forest Survey of India
-- CAG Wildlife Reports
-- WWF India
-
----
-
-## 👥 Team
-Built for the **Gemini 3 / Kaggle AI Challenge**  
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
